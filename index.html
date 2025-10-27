@@ -1,0 +1,73 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="icon" href="icon.png">
+    <title>Calculator</title>
+  </head>
+  <body class="font-[Outfit] bg-slate-900 text-slate-50">
+    <main>
+        <section class="flex flex-col gap-5 fixed inset-0 justify-center items-center w-full">
+            <!-- Main Title Start -->
+            <div>
+                <h1 class="text-2xl font-semibold">Calculator Sederhana</h1>
+            </div>
+            <!-- Main Title End -->
+            
+            <!-- Calcultor Start -->
+             <div class="rounded-2xl sm:min-w-md min-w-[90%]  text-xl shadow-sm bg-slate-800 space-y-5 px-5 py-6">
+                <!-- Display Start -->
+                 <div class="rounded-2xl overflow-x-auto bg-slate-900 w-full px-7 py-6 flex justify-end">
+                    <p id="textDisplay" class="font-light text-3xl"></p>
+                 </div>
+                <!-- Display End -->
+
+                 <!-- Operator Start -->
+                 <div id="buttonWrapper" class="grid grid-cols-4  gap-3 font-medium [&>*]:rounded-2xl [&>*]:p-5 [&>*]:flex [&>*]:justify-center [&>*]:items-center [&>*]:cursor-pointer [&>*]:transition-all [&>*]:duration-150 ">
+                    <!-- First Line Start -->
+                    <button class="bg-rose-600 hover:bg-red-600" data-value="clear">C</button>
+                    <button class="bg-rose-700 hover:bg-red-700" data-value="delete"><span class="-rotate-180 flex items-center">⌫</span></button>
+                    <button class="bg-orange-500 hover:bg-orange-600" data-value="divide">÷</button>
+                    <button class="bg-orange-500 hover:bg-orange-600" data-value="multiply">x</button>
+                    <!-- First Line End -->
+
+                    <!-- Second Line Start -->
+                    <button class="bg-slate-700 hover:bg-slate-600" data-value="7">7</button>
+                    <button class="bg-slate-700 hover:bg-slate-600" data-value="8">8</button>
+                    <button class="bg-slate-700 hover:bg-slate-600" data-value="9">9</button>
+                    <button class="bg-orange-500 hover:bg-orange-600" data-value="reduce">-</button>
+                    <!-- Second Line End -->
+                    
+                    <!-- Third Line Start -->
+                    <button class="bg-slate-700 hover:bg-slate-600" data-value="4">4</button>
+                    <button class="bg-slate-700 hover:bg-slate-600" data-value="5">5</button>
+                    <button class="bg-slate-700 hover:bg-slate-600" data-value="6">6</button>
+                    <button class="bg-orange-500 hover:bg-orange-600" data-value="add">+</button>
+                    <!-- Third Line End -->
+
+                    <!-- Fourth Line Start -->
+                    <button class="bg-slate-700 hover:bg-slate-600" data-value="1">1</button>
+                    <button class="bg-slate-700 hover:bg-slate-600" data-value="2">2</button>
+                    <button class="bg-slate-700 hover:bg-slate-600" data-value="3">3</button>
+                    <button class="bg-green-500 hover:bg-green-600 row-span-2" data-value="equal">=</button>
+                    <!-- Fourth Line End -->
+                    
+                    <!-- Fifth Line Start -->
+                    <button class="bg-slate-700 hover:bg-slate-600 col-span-2" data-value="0">0</button>
+                    <button class="bg-slate-700 hover:bg-slate-600" data-value="dot">.</button>
+                </div>
+                 <!-- Operator End -->
+             </div>
+            <!-- Calcultor End -->
+        </section>
+    </main>
+    <script src="scripts.js">
+    </script>
+  </body>
+</html>
